@@ -1,0 +1,57 @@
+body{
+    background-color: #ccc;
+    font-family: sans-serif;
+}
+
+
+.container{
+    width: 900px ;
+    margin: 0 auto;
+     max-width: 600px;
+    padding: 20px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 50px;
+    box-shadow: 11px 14px 5px rgb(1, 1, 1, 0.8);
+    border-radius: 36px;
+    border: 2px solid red;
+    text-transform: capitalize;
+}
+    
+.heading{
+    text-decoration: underline;
+}
+
+.box1{
+ color: red;
+ font-family: sans-serif;
+
+}
+
+.box1:hover{
+    color: black;
+}
+.image img{
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+
+.ingreadients{
+    color: rgb(97, 97, 206);
+    
+
+}
+
+.ingreadients:hover{
+    color: rgb(18, 18, 161)
+}
+
+.instructions{
+    color: rgb(97, 97, 206);
+}
+
+.instructions:hover{
+    color: rgb(18, 18, 161)
+}
